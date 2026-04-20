@@ -1,0 +1,12 @@
+# Dependências — recriadas via npm install
+node_modules/
+
+# Código compilado — gerado via npm run build
+dist/
+
+# Variáveis de ambiente — contém senhas, nunca sobe para o Git
+.env
+
+# Logs
+*.log
+npm-debug.log*
